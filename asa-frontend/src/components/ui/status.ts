@@ -1,6 +1,6 @@
 import type { Tone } from './Badge'
 
-export type StatusGroup = 'production' | 'payment' | 'approval' | 'delivery' | 'stock' | 'sale' | 'order'
+export type StatusGroup = 'production' | 'payment' | 'approval' | 'delivery' | 'stock' | 'sale' | 'order' | 'expense'
 
 export const STATUS_MAP: Record<StatusGroup, Record<string, { label: string; tone: Tone }>> = {
   production: {
@@ -31,6 +31,10 @@ export const STATUS_MAP: Record<StatusGroup, Record<string, { label: string; ton
     low: { label: 'Low stock', tone: 'warning' },
     out: { label: 'Out of stock', tone: 'danger' },
   },
+  expense: {
+      recorded: { label: 'Recorded', tone: 'success' },
+      voided: { label: 'Voided', tone: 'neutral' },
+    },
     sale: {
     completed: { label: 'Completed', tone: 'success' },
     cancelled: { label: 'Cancelled', tone: 'neutral' },
