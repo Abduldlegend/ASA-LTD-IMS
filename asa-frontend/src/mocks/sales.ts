@@ -101,6 +101,9 @@ function seed() {
 seed()
 onMockReset(seed)
 
+/** For the deliveries mock: the sales that goods can be sent out for. */
+export const saleRecords = () => sales
+
 // ---------------------------------------------------------------- handlers
 
 function findSale(config: InternalAxiosRequestConfig, id: string) {

@@ -20,8 +20,9 @@ import { CustomersPage } from '@/pages/CustomersPage'
 import { SalesPage } from '@/pages/SalesPage'
 import { OrdersPage } from '@/pages/OrdersPage'
 import { PurchasesPage } from '@/pages/PurchasesPage'
+import { DeliveriesPage } from '@/pages/DeliveriesPage'
 
-const BUILT = new Set(['/dashboard', '/users', '/products', '/raw-materials', '/suppliers', '/inventory', '/production', '/customers', '/sales', '/orders', '/purchases'])
+const BUILT = new Set(['/dashboard', '/users', '/products', '/raw-materials', '/suppliers', '/inventory', '/production', '/customers', '/sales', '/orders', '/purchases', '/deliveries'])
 
 const DESCRIPTIONS: Record<string, string> = {
   '/dashboard': 'Sales, expenses, profit and stock at a glance',
@@ -66,6 +67,7 @@ export default function App() {
           <Route path="/sales" element={<SalesPage />} />
           <Route path="/orders" element={<OrdersPage />} />
           <Route path="/purchases" element={<PurchasesPage />} />
+          <Route path="/deliveries" element={<DeliveriesPage />} />
           {ALL_NAV_ITEMS.filter((item) => !BUILT.has(item.path)).map((item) => (
             <Route
               key={item.path}
